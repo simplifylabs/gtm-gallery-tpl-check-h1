@@ -1,0 +1,5 @@
+homepage: "https://example.com"
+documentation: "https://example.com"
+versions:
+  - sha: "f1d8dcb6897143ad8f7c20e2898f11202de01b81"
+    changeNotes: "zzq"
